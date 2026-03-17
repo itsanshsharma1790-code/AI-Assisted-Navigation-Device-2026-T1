@@ -9,3 +9,4 @@ An AI-powered assistive device to help visually impaired individuals navigate sa
   - Ho Ching Lin (Felix) – Stream Lead
   - Swapneel Nandkumar Managaonkar
   - Muhammad Hamza Aamir
+  - Nirja Manoj Sabara
